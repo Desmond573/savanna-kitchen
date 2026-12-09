@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" role="img" aria-labelledby="aboutTitle">
+  <title id="aboutTitle">Illustrated cooking pot surrounded by fresh ingredients</title>
+
+  <!-- backdrop -->
+  <circle cx="260" cy="215" r="194" fill="#F4E3C6" />
+  <circle cx="260" cy="215" r="150" fill="#EFD6AC" />
+
+  <!-- steam -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.9">
+    <path d="M216 142c-14-20 12-30 0-50" />
+    <path d="M262 128c-14-22 14-32 2-54" />
+    <path d="M308 142c-14-20 12-30 0-50" />
+  </g>
+
+  <!-- pot -->
+  <rect x="98" y="240" width="46" height="18" rx="9" fill="#8F3420" />
+  <rect x="376" y="240" width="46" height="18" rx="9" fill="#8F3420" />
+  <path d="M140 246h240v24c0 62-44 96-120 96s-120-34-120-96z" fill="#B4472B" />
+  <rect x="126" y="226" width="268" height="32" rx="16" fill="#8F3420" />
+  <ellipse cx="260" cy="232" rx="120" ry="16" fill="#E8A33D" />
+  <path d="M170 280c18 40 60 62 90 62s72-22 90-62" fill="none" stroke="#8F3420" stroke-width="6" opacity="0.6" />
+
+  <!-- tomato -->
+  <circle cx="122" cy="352" r="25" fill="#C9552F" />
+  <path d="M122 327c4-11 14-13 21-9-4 11-13 13-21 9z" fill="#4F6B3A" />
+
+  <!-- chilli pepper -->
+  <path d="M406 330c18 4 28 20 22 36-4 12-18 16-26 8-10-10-8-30 4-44z" fill="#C0392B" />
+  <path d="M406 330c-2-8 2-14 9-16" stroke="#4F6B3A" stroke-width="6" fill="none" stroke-linecap="round" />
+
+  <!-- herbs -->
+  <path d="M382 392c-16-16-14-32 2-40 10 14 8 30-2 40z" fill="#4F6B3A" />
+  <path d="M118 396c16-14 32-10 38 6-15 9-30 6-38-6z" fill="#5D7B3F" />
+
+  <!-- wooden spoon -->
+  <g transform="rotate(24 440 180)">
+    <rect x="432" y="140" width="10" height="90" rx="5" fill="#8B5A2B" />
+    <ellipse cx="437" cy="128" rx="16" ry="22" fill="#A06A35" />
+  </g>
+</svg>
